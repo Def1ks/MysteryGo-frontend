@@ -1,6 +1,16 @@
 # MysteryGo Frontend
 
-Клиентская часть Telegram Mini App **MysteryGo** ([@MysteryGoBot](https://t.me)) для поиска случайных локаций, просмотра маршрутов и отправки отзывов.
+Клиентская часть сервиса **MysteryGo** ([Telegram Mini App @MysteryGoBot](https://t.me/MysteryGoBot)) — интерактивного приложения для спонтанных прогулок и открытия новых интересных мест в городе.
+
+Интерфейс построен как нативное мини-приложение внутри Telegram: пользователь выбирает настроение или категорию отдыха (гастрономия, активный досуг, ночная жизнь), задает радиус поиска, запускает анимацию подбора локации и сразу получает готовую карточку места с маршрутом и возможностью оставить отзыв после посещения.
+
+---
+
+## ✨ Особенности интерфейса
+
+* **Нативная интеграция с Telegram:** адаптация под тему и элементы управления Telegram WebApp API, автоматический запрос геолокации пользователя.
+* **Интерактивный сценарий подбора:** плавные переходы между экранами (`HomeScreen`, `SearchingScreen`, `ResultScreen`), визуальные эффекты (`BokehBackground`, `StoneBlob`) и удобный лист построения маршрута (`RouteSheet`).
+* **Обратная связь и история:** экраны оценки посещенных мест (`ReviewScreen`, `SuccessScreen`) и синхронизация статусов с бэкендом.
 
 ---
 
@@ -9,9 +19,8 @@
 * **Фреймворк и язык:** React, TypeScript
 * **Сборщик:** Vite
 * **Стилизация:** Tailwind CSS
-* **Интеграции:** Telegram WebApp API (получение геолокации, нативный интерфейс Mini App)
+* **Интеграции:** Telegram WebApp API
 
----
 
 ## 🚀 Локальный запуск
 
@@ -36,5 +45,5 @@ npm run dev
 ---
 
 ## 🔗 Связанные ресурсы
-* **Telegram-бот (Live):** [@MysteryGoBot](https://t.me)
-* **Backend (Go + PostgreSQL):** [MysteryGo-backend](https://github.com)
+* **Telegram-бот (Live):** [@MysteryGoBot](https://t.me/MysteryGoBot)
+* **Backend (Go + PostgreSQL):** [MysteryGo-backend](https://github.com/Def1ks/MysteryGo-backend)
